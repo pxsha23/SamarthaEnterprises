@@ -1,0 +1,538 @@
+{
+  "site": {
+    "name": "Samartha Enterprises",
+    "tagline": "Stand Taller.",
+    "whatsapp": "919834366003",
+    "phoneDisplay": "+91 98343 66003",
+    "catalogLink": "https://wa.me/c/919834366003",
+    "email": "",
+    "address": "",
+    "hours": "",
+    "instagram": "",
+    "facebook": "",
+    "logEnquiries": true
+  },
+  "categories": [
+    {
+      "id": "corporate",
+      "name": "Corporate",
+      "img": "/assets/img/corporate-suit.jpg",
+      "blurb": "Blazers, suits, formal shirts and trousers for offices, banks and front desks."
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "img": "/assets/img/security.jpg",
+      "blurb": "Guard uniforms, jackets and reflective vests with your agency name and badges."
+    },
+    {
+      "id": "medical",
+      "name": "Medical",
+      "img": "/assets/img/scrubs-teal.jpg",
+      "blurb": "Lab coats and scrubs for doctors, nurses, labs and hospital staff."
+    },
+    {
+      "id": "school",
+      "name": "School",
+      "img": "/assets/img/school-checks.jpg",
+      "blurb": "Shirts, trousers, skirts and ties made to your school colours and checks."
+    },
+    {
+      "id": "shirts",
+      "name": "Shirts",
+      "img": "/assets/img/check-shirt.jpg",
+      "blurb": "Formal and casual shirts in solids, stripes and checks."
+    },
+    {
+      "id": "tshirts",
+      "name": "T-shirts",
+      "img": "/assets/img/polo-black.jpg",
+      "blurb": "Polo and round-neck T-shirts for teams, events and promotions."
+    },
+    {
+      "id": "kids",
+      "name": "Kids wear",
+      "img": "/assets/img/kids-kurta.jpg",
+      "blurb": "Soft cotton kurtas and everyday wear for children."
+    }
+  ],
+  "products": [
+    {
+      "id": "corporate-suit",
+      "cat": "corporate",
+      "name": "Corporate two-piece suit",
+      "img": "/assets/img/corporate-suit.jpg",
+      "fit": "Tailored fit",
+      "fabric": "Poly-viscose suiting",
+      "colours": [
+        {
+          "name": "Navy",
+          "hex": "#1f2a44"
+        },
+        {
+          "name": "Charcoal",
+          "hex": "#3a3d42"
+        },
+        {
+          "name": "Black",
+          "hex": "#111"
+        }
+      ],
+      "sizes": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "price": "",
+      "tag": "Bestseller",
+      "popular": 9,
+      "desc": "A two-piece suit for managers, front-desk and sales staff. Your company logo can be embroidered on the chest pocket."
+    },
+    {
+      "id": "corporate-blazer",
+      "cat": "corporate",
+      "name": "Single-breasted office blazer",
+      "img": "/assets/img/corporate-blazer.jpg",
+      "fit": "Slim fit",
+      "fabric": "Poly-viscose suiting",
+      "colours": [
+        {
+          "name": "Navy",
+          "hex": "#1f2a44"
+        },
+        {
+          "name": "Black",
+          "hex": "#111"
+        }
+      ],
+      "sizes": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "price": "",
+      "popular": 6,
+      "desc": "A two-button blazer that pairs with formal trousers. Lined body with an inside pocket.",
+      "tag": ""
+    },
+    {
+      "id": "corporate-shirt",
+      "cat": "corporate",
+      "name": "Corporate formal shirt",
+      "img": "/assets/img/corporate-shirt.jpg",
+      "fit": "Regular fit",
+      "fabric": "Cotton-rich poplin",
+      "colours": [
+        {
+          "name": "White",
+          "hex": "#fafafa"
+        },
+        {
+          "name": "Sky blue",
+          "hex": "#cfe0f5"
+        },
+        {
+          "name": "Light grey",
+          "hex": "#d9dadc"
+        }
+      ],
+      "sizes": [
+        "38",
+        "39",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "price": "",
+      "tag": "New",
+      "popular": 7,
+      "desc": "A full-sleeve office shirt with a firm collar. Optional logo embroidery on the pocket or cuff."
+    },
+    {
+      "id": "security-vest",
+      "cat": "security",
+      "name": "Security uniform with reflective vest",
+      "img": "/assets/img/security.jpg",
+      "fit": "Regular fit",
+      "fabric": "Terry-cotton twill + mesh vest",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#1a1a1a"
+        },
+        {
+          "name": "Navy",
+          "hex": "#1f2a44"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "price": "",
+      "tag": "Bestseller",
+      "popular": 10,
+      "desc": "Shirt and cargo trousers with a high-visibility vest. \"SECURITY\" or your agency name can be printed on the back."
+    },
+    {
+      "id": "security-jacket",
+      "cat": "security",
+      "name": "Security guard jacket",
+      "img": "/assets/img/security-night.jpg",
+      "fit": "Relaxed fit",
+      "fabric": "Polyester shell, quilted lining",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#1a1a1a"
+        },
+        {
+          "name": "Navy",
+          "hex": "#1f2a44"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "price": "",
+      "popular": 5,
+      "desc": "A warm jacket for night shifts and gate duty, with a printed or embroidered back panel.",
+      "tag": ""
+    },
+    {
+      "id": "lab-coat",
+      "cat": "medical",
+      "name": "Doctor's lab coat",
+      "img": "/assets/img/lab-coat.jpg",
+      "fit": "Relaxed fit",
+      "fabric": "Poly-cotton drill",
+      "colours": [
+        {
+          "name": "White",
+          "hex": "#fafafa"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "price": "",
+      "tag": "Bestseller",
+      "popular": 8,
+      "desc": "A knee-length lab coat with three pockets. Doctor or hospital name embroidery available."
+    },
+    {
+      "id": "scrubs-teal",
+      "cat": "medical",
+      "name": "V-neck scrub set",
+      "img": "/assets/img/scrubs-teal.jpg",
+      "fit": "Relaxed fit",
+      "fabric": "Poly-cotton stretch",
+      "colours": [
+        {
+          "name": "Teal",
+          "hex": "#1f9aa5"
+        },
+        {
+          "name": "Navy",
+          "hex": "#1f2a44"
+        },
+        {
+          "name": "Wine",
+          "hex": "#6d2135"
+        },
+        {
+          "name": "Sky blue",
+          "hex": "#8fb1e0"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "price": "",
+      "popular": 9,
+      "desc": "A V-neck top and drawstring trousers for nurses, ward and OT staff. Name and logo embroidery on the chest.",
+      "tag": ""
+    },
+    {
+      "id": "scrubs-blue",
+      "cat": "medical",
+      "name": "Classic scrub top with pocket",
+      "img": "/assets/img/scrubs-blue.jpg",
+      "fit": "Regular fit",
+      "fabric": "Poly-cotton",
+      "colours": [
+        {
+          "name": "Ceil blue",
+          "hex": "#8fb1e0"
+        },
+        {
+          "name": "Green",
+          "hex": "#4f8a6e"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "price": "",
+      "popular": 4,
+      "desc": "A short-sleeve scrub top with a chest pocket, made for daily washing.",
+      "tag": ""
+    },
+    {
+      "id": "school-checks",
+      "cat": "school",
+      "name": "School check shirt with contrast collar",
+      "img": "/assets/img/school-checks.jpg",
+      "fit": "Regular fit",
+      "fabric": "Poly-cotton yarn-dyed checks",
+      "colours": [
+        {
+          "name": "Blue checks",
+          "hex": "#9fb8d9"
+        },
+        {
+          "name": "As per school",
+          "hex": "#cccccc"
+        }
+      ],
+      "sizes": [
+        "20",
+        "22",
+        "24",
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "price": "",
+      "tag": "Bestseller",
+      "popular": 10,
+      "desc": "A half-sleeve check shirt with contrast collar and cuffs, and a pocket for the school badge."
+    },
+    {
+      "id": "school-tie",
+      "cat": "school",
+      "name": "School shirt and striped tie set",
+      "img": "/assets/img/school-tie.jpg",
+      "fit": "Regular fit",
+      "fabric": "Poly-cotton",
+      "colours": [
+        {
+          "name": "Light blue",
+          "hex": "#a9c4e6"
+        },
+        {
+          "name": "White",
+          "hex": "#fafafa"
+        }
+      ],
+      "sizes": [
+        "20",
+        "22",
+        "24",
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "price": "",
+      "popular": 7,
+      "desc": "A full-sleeve shirt with a matching tie in your school stripes. Trousers and skirts made to match.",
+      "tag": ""
+    },
+    {
+      "id": "check-shirt",
+      "cat": "shirts",
+      "name": "Gingham casual shirt",
+      "img": "/assets/img/check-shirt.jpg",
+      "fit": "Regular fit",
+      "fabric": "Cotton yarn-dyed gingham",
+      "colours": [
+        {
+          "name": "Maroon",
+          "hex": "#7a2b33"
+        },
+        {
+          "name": "Blue",
+          "hex": "#2f5d9b"
+        },
+        {
+          "name": "Black",
+          "hex": "#222"
+        }
+      ],
+      "sizes": [
+        "38",
+        "39",
+        "40",
+        "42",
+        "44"
+      ],
+      "price": "",
+      "tag": "New",
+      "popular": 6,
+      "desc": "A full-sleeve gingham shirt for retail staff, staff casual days and events."
+    },
+    {
+      "id": "polo",
+      "cat": "tshirts",
+      "name": "Polo neck T-shirt",
+      "img": "/assets/img/polo-black.jpg",
+      "fit": "Regular fit",
+      "fabric": "Spun Matty 230 gsm",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#151515"
+        },
+        {
+          "name": "Navy",
+          "hex": "#1f2a44"
+        },
+        {
+          "name": "White",
+          "hex": "#fafafa"
+        },
+        {
+          "name": "Maroon",
+          "hex": "#6d2135"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "price": "",
+      "tag": "Bestseller",
+      "popular": 10,
+      "desc": "A heavy 230 gsm polo for company teams and events. Logo printing or embroidery on the chest."
+    },
+    {
+      "id": "polo-tipped",
+      "cat": "tshirts",
+      "name": "Tipped collar polo T-shirt",
+      "img": "/assets/img/polo-flatlay.jpg",
+      "fit": "Regular fit",
+      "fabric": "Polyester pique",
+      "colours": [
+        {
+          "name": "Grey",
+          "hex": "#b9bcc1"
+        },
+        {
+          "name": "White",
+          "hex": "#fafafa"
+        },
+        {
+          "name": "Navy",
+          "hex": "#1f2a44"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "price": "",
+      "popular": 6,
+      "desc": "A polo with contrast tipping on the collar and sleeves, for sports teams and corporate events.",
+      "tag": ""
+    },
+    {
+      "id": "polo-plain",
+      "cat": "tshirts",
+      "name": "Plain polo for printing",
+      "img": "/assets/img/polo-navy.jpg",
+      "fit": "Regular fit",
+      "fabric": "Spun Matty 230 gsm",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#151515"
+        },
+        {
+          "name": "Navy",
+          "hex": "#1f2a44"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "price": "",
+      "popular": 5,
+      "desc": "A plain polo ready for your logo, print or embroidery.",
+      "tag": ""
+    },
+    {
+      "id": "kids-kurta",
+      "cat": "kids",
+      "name": "Children's cotton printed kurta",
+      "img": "/assets/img/kids-kurta.jpg",
+      "fit": "Comfort fit",
+      "fabric": "Cotton printed",
+      "colours": [
+        {
+          "name": "Mustard print",
+          "hex": "#d9a227"
+        },
+        {
+          "name": "Assorted",
+          "hex": "#c0392b"
+        }
+      ],
+      "sizes": [
+        "22",
+        "24",
+        "26",
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "price": "₹275",
+      "tag": "In stock",
+      "popular": 8,
+      "desc": "A soft printed cotton kurta for children, available in sizes 22 to 34."
+    }
+  ]
+}

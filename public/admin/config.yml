@@ -1,0 +1,80 @@
+# Decap CMS configuration (https://decapcms.org/docs/)
+# Setup is in README.md, section "Admin panel".
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/samartha-site   # <-- change this
+  branch: main
+  # Netlify supplies the GitHub login (Site configuration > Access & security > OAuth).
+
+# Uncomment to try the admin panel on your own computer without logging in:
+# local_backend: true      # then run:  npx decap-server   and open http://localhost:8080/admin/
+
+site_url: https://samarthaenterprises.in
+display_url: https://samarthaenterprises.in
+media_folder: public/assets/img
+public_folder: /assets/img
+locale: en
+
+collections:
+  - name: catalog
+    label: Website content
+    editor: { preview: false }
+    files:
+      - name: catalog
+        label: Products, categories and contact details
+        file: public/content/catalog.json
+        format: json
+        fields:
+          - label: Business details
+            name: site
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Business name, name: name, widget: string }
+              - { label: Tagline, name: tagline, widget: string }
+              - { label: WhatsApp number (country code + number, no + or spaces), name: whatsapp, widget: string, pattern: ['^[0-9]{10,15}$', 'Digits only, e.g. 919834366003'] }
+              - { label: Phone number as shown, name: phoneDisplay, widget: string }
+              - { label: WhatsApp catalog link, name: catalogLink, widget: string, required: false }
+              - { label: Email, name: email, widget: string, required: false }
+              - { label: Address, name: address, widget: text, required: false }
+              - { label: Working hours, name: hours, widget: string, required: false }
+              - { label: Instagram link, name: instagram, widget: string, required: false }
+              - { label: Facebook link, name: facebook, widget: string, required: false }
+              - { label: Save a copy of enquiries in Netlify, name: logEnquiries, widget: boolean, default: true }
+          - label: Categories
+            name: categories
+            widget: list
+            summary: '{{fields.name}}'
+            fields:
+              - { label: ID (lowercase, no spaces, used in links), name: id, widget: string, pattern: ['^[a-z0-9-]+$', 'Lowercase letters, numbers and dashes'] }
+              - { label: Name, name: name, widget: string }
+              - { label: Photo, name: img, widget: image }
+              - { label: Short description, name: blurb, widget: text }
+          - label: Products
+            name: products
+            widget: list
+            summary: '{{fields.name}} ({{fields.cat}})'
+            fields:
+              - { label: ID (lowercase, no spaces, unique), name: id, widget: string, pattern: ['^[a-z0-9-]+$', 'Lowercase letters, numbers and dashes'] }
+              - { label: Name, name: name, widget: string }
+              - { label: Category ID (must match a category ID), name: cat, widget: string }
+              - { label: Photo (portrait 4:5), name: img, widget: image }
+              - { label: Description, name: desc, widget: text }
+              - { label: Fit, name: fit, widget: string, default: Regular fit }
+              - { label: Fabric, name: fabric, widget: string }
+              - { label: Price (leave empty for "Ask for price"), name: price, widget: string, required: false, hint: 'e.g. ₹275' }
+              - label: Label on photo
+                name: tag
+                widget: select
+                required: false
+                options: ['', 'Bestseller', 'New', 'In stock']
+              - { label: Popularity (higher shows first), name: popular, widget: number, value_type: int, default: 5, min: 0, max: 10 }
+              - { label: Hide from website, name: hidden, widget: boolean, default: false, required: false }
+              - label: Colours
+                name: colours
+                widget: list
+                summary: '{{fields.name}}'
+                fields:
+                  - { label: Colour name, name: name, widget: string }
+                  - { label: Colour, name: hex, widget: color, default: '#1f2a44' }
+              - { label: Sizes (comma separated), name: sizes, widget: list, default: ['S','M','L','XL','XXL'] }
